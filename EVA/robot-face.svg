@@ -1,0 +1,34 @@
+<svg width="626" height="626" viewBox="0 0 626 626" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="626" height="626" fill="#CFE4F5"/>
+  <ellipse cx="313" cy="554" rx="89" ry="19" fill="#9FB6E4"/>
+  <g transform="translate(92 72)">
+    <ellipse cx="220" cy="388" rx="87" ry="22" fill="#172B73"/>
+    <path d="M121 227H319C341 227 359 245 359 267V330C359 352 341 370 319 370H121C99 370 81 352 81 330V267C81 245 99 227 121 227Z" fill="#FDFEFF" stroke="#172B73" stroke-width="6"/>
+    <path d="M156 198H284V230H156V198Z" fill="#FDFEFF" stroke="#172B73" stroke-width="6"/>
+    <rect x="193" y="290" width="54" height="36" rx="6" fill="#62F3FF" stroke="#172B73" stroke-width="6"/>
+    <path d="M110 238C88 247 66 274 58 308C51 338 57 367 76 381C89 391 108 391 120 379L137 362C119 350 110 327 113 299L110 238Z" fill="#FDFEFF" stroke="#172B73" stroke-width="6"/>
+    <path d="M330 238C352 247 374 274 382 308C389 338 383 367 364 381C351 391 332 391 320 379L303 362C321 350 330 327 327 299L330 238Z" fill="#FDFEFF" stroke="#172B73" stroke-width="6"/>
+    <path d="M95 367C94 383 101 397 113 405C124 413 139 412 149 403" stroke="#172B73" stroke-width="6" stroke-linecap="round"/>
+    <path d="M345 367C346 383 339 397 327 405C316 413 301 412 291 403" stroke="#172B73" stroke-width="6" stroke-linecap="round"/>
+    <path d="M184 370H256C271 370 283 382 283 397V406H157V397C157 382 169 370 184 370Z" fill="#1A2D79"/>
+    <g>
+      <path d="M99 46C108 18 133 0 162 0H278C307 0 332 18 341 46L352 81C360 111 338 141 307 141H133C102 141 80 111 88 81L99 46Z" fill="#FDFEFF" stroke="#172B73" stroke-width="6"/>
+      <path d="M67 72C51 75 38 90 38 108V165C38 182 51 197 67 200H86V72H67Z" fill="#FDFEFF" stroke="#172B73" stroke-width="6"/>
+      <path d="M373 72C389 75 402 90 402 108V165C402 182 389 197 373 200H354V72H373Z" fill="#FDFEFF" stroke="#172B73" stroke-width="6"/>
+      <path d="M133 30L107 63" stroke="#172B73" stroke-width="6" stroke-linecap="round"/>
+      <path d="M309 30L335 63" stroke="#172B73" stroke-width="6" stroke-linecap="round"/>
+      <rect x="102" y="75" width="236" height="138" rx="31" fill="#0C1E64" stroke="#172B73" stroke-width="6"/>
+      <rect x="110" y="83" width="220" height="122" rx="27" fill="url(#screenGlow)"/>
+      <ellipse cx="173" cy="142" rx="22" ry="30" fill="#62F3FF"/>
+      <ellipse cx="267" cy="142" rx="22" ry="30" fill="#62F3FF"/>
+      <path d="M190 188C196 199 207 206 220 206C233 206 244 199 250 188" stroke="#62F3FF" stroke-width="8" stroke-linecap="round"/>
+    </g>
+  </g>
+  <defs>
+    <radialGradient id="screenGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 144) rotate(90) scale(76 140)">
+      <stop stop-color="#12338A"/>
+      <stop offset="0.65" stop-color="#0C1E64"/>
+      <stop offset="1" stop-color="#09154A"/>
+    </radialGradient>
+  </defs>
+</svg>
